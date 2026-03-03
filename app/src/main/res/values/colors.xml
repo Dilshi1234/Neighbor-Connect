@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Color (60%) - A soft, warm background color -->
+    <color name="background_peach">#FFE0B2</color>
+    <!-- The main color of the two houses, a darker shade of teal -->
+    <color name="primary_houses">#004D40</color>
+    <!-- The color of the sun and wave, a vibrant orange -->
+    <color name="primary_sun_wave">#FF9800</color>
+
+    <!-- Secondary Color (30%) - Used for text and icons -->
+    <color name="secondary_text">#6D4C41</color>
+    <color name="secondary_accent">#FFCC80</color>
+
+    <!-- Accent Color (10%) - Used for call-to-action buttons and accents -->
+    <color name="accent_button">#FF5722</color>
+
+    <!-- General colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="light_orange">#FFE5B4</color>
+    <color name="purple">#6A1B9A</color>
+</resources>

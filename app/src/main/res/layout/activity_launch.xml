@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_peach"
+    tools:context=".MainActivity">
+
+    <!-- A vertical LinearLayout to group the logo, app name, and slogan -->
+    <LinearLayout
+        android:id="@+id/logo_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- ImageView for the logo. The image file must be in res/drawable. -->
+
+        <!-- TextView for the app name -->
+        <ImageView
+            android:id="@+id/app_logo"
+            android:layout_width="278dp"
+            android:layout_height="200dp"
+            android:contentDescription="@string/logo_description"
+            android:src="@drawable/logo" />
+
+        <TextView
+            android:id="@+id/app_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary_houses"
+            android:layout_marginTop="16dp" />
+
+        <!-- TextView for the slogan -->
+        <TextView
+            android:id="@+id/app_slogan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/slogan"
+            android:textSize="18sp"
+            android:textColor="@color/secondary_text"
+            android:layout_marginTop="8dp" />
+    </LinearLayout>
+
+    <!-- Button at the bottom right to navigate to the next screen -->
+    <Button
+        android:id="@+id/get_started_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="40dp"
+        android:text="@string/get_started"
+        android:textColor="@color/white"
+        android:backgroundTint="#B86E36"
+        android:paddingHorizontal="40dp"
+        android:paddingVertical="12dp" />
+
+</RelativeLayout>
